@@ -106,10 +106,11 @@ def download_pdf(file_id: int):
     """
     특정 파일 ID의 PDF 다운로드
     """
+    title = db.get_file_name(file_id)
     pdf_path = os.path.join(UPLOAD_DIR, f"{file_id}.pdf")
     if not os.path.exists(pdf_path):
         return JSONResponse(content={"error": "PDF not found"}, status_code=404)
-    return FileResponse(pdf_path, media_type="application/pdf", filename=f"{file_id}.pdf")
+    return FileResponse(pdf_path, media_type="application/pdf", filename=f"{title}")
 
 
 # ✅ 추출 텍스트 다운로드
@@ -118,7 +119,7 @@ def download_txt(file_id: int, ocr_type: str):
     """
     특정 파일 ID의 특정 OCR TXT 다운로드
     """
-    title = db.get_file_title(file_id)
+    title = db.get_file_name(file_id)
 
     # f-string 사용 시 따옴표와 괄호 확인
     txt_path = os.path.join(EXTRACT_DIR, ocr_type, f"{file_id}.txt")

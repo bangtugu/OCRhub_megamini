@@ -1,6 +1,18 @@
-import db_connect
+import oracledb
 
-conn = db_connect.get_connection()
+# Oracle Instant Client 경로 지정
+oracledb.init_oracle_client(
+    lib_dir=r"C:\Users\PC1\Desktop\oracle\instantclient-basic-windows.x64-19.28.0.0.0dbru\instantclient_19_28"
+)
+
+def get_connection():
+    return oracledb.connect(
+        user="아이디",        # 유저 아이디
+        password="비밀번호", # 유저 비밀번호
+        dsn="localhost:1521/xe"
+    )
+
+conn = get_connection()
 cursor = conn.cursor()
 
 # FILES 테이블 생성
