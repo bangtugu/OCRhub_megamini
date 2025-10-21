@@ -32,7 +32,7 @@ cd ..
 ```bash
 # Oracle Instant Client 다운로드 받은 경로 설정
 lib_dir = 'PATH'
-
+# ex ) C:\Users\PC1\Desktop\oracle\instantclient-basic-windows.x64-19.28.0.0.0dbru\instantclient_19_28
 # 오라클 테이블에 맞는 아이디, 비밀번호 입력
 user = '아이디'
 password = '비밀번호'
@@ -58,6 +58,14 @@ CREATE TABLE FILES (
 ```sql
 # 말그대로 테이블 드랍하는 코드
 ```
+
+
+
+#### !!각 Backend 내부 db.py에도 user, password, path 설정 해줘야함!!
+
+
+
+
 
 
 
