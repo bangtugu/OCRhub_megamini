@@ -87,5 +87,4 @@ pnpm-debug.log*
 # ============================================================
 
 # Ignore local bat/sh scripts if not for deployment
-start.bat
 *.sh
