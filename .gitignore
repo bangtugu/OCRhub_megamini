@@ -1,0 +1,91 @@
+# ============================================================
+# 🧠 Global settings
+# ============================================================
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & logs
+__pycache__/
+*.py[cod]
+*.log
+*.sqlite3
+*.db
+
+# Jupyter
+.ipynb_checkpoints
+
+# Environment files
+.env
+.env.*
+
+# Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================================================
+# 🐍 FastAPI Backend Projects
+# ============================================================
+
+briefer/__pycache__/
+extract_manager/__pycache__/
+extractor_easyocr/__pycache__/
+extractor_paddleocr/__pycache__/
+extractor_pytesseract/__pycache__/
+file_manager/__pycache__/
+
+# Build or cache files for Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Local data folders (DO NOT COMMIT)
+uploaded_files/
+extracted_texts/
+summary_texts/
+
+# ============================================================
+# ⚛️ React Frontend
+# ============================================================
+
+front/node_modules/
+front/build/
+front/.env
+front/.eslintcache
+front/package-lock.json
+
+# Optional React debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================================================
+# 🧾 System / Temporary files
+# ============================================================
+
+*.tmp
+*.bak
+*.old
+*.orig
+*.log
+*.out
+
+# ============================================================
+# 🚀 Custom scripts
+# ============================================================
+
+# Ignore local bat/sh scripts if not for deployment
+start.bat
+*.sh
